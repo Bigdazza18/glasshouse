@@ -1,0 +1,3451 @@
+{
+  "device": "LG OLED55CX6LA, webOS 5.6.2",
+  "guide": {
+    "before": {
+      "betweenKeys": 220,
+      "idleFrameGapsMs": [
+        10.600000001431908,
+        16.00000000325963,
+        22.899999996297993,
+        10.999999998603016,
+        16.100000000733417,
+        22.799999998824205,
+        11.200000000826549,
+        15.900000005785841,
+        24.299999997310806,
+        9.899999997287523,
+        16.20000000548316,
+        23.099999998521525,
+        10.099999999511056,
+        16.799999997601844,
+        23.9000000001397,
+        9.299999997892883,
+        16.90000000235159,
+        21.500000002561137,
+        11.500000000523869,
+        16.899999995075632,
+        23.600000000442378,
+        9.700000002339948,
+        16.700000000128057,
+        21.999999997206032,
+        11.200000000826549,
+        16.800000004877802,
+        21.999999997206032,
+        11.500000000523869,
+        16.499999997904524,
+        22.100000001955777,
+        11.299999998300336,
+        16.799999997601844,
+        23.80000000266591,
+        9.799999999813735,
+        16.400000000430737,
+        21.699999997508712,
+        11.900000004970934,
+        16.199999998207204,
+        21.899999999732245,
+        11.800000000221189,
+        15.899999998509884,
+        22.400000001653098,
+        11.599999997997656,
+        16.30000000295695,
+        21.800000002258457,
+        12.199999997392297,
+        16.199999998207204,
+        21.899999999732245,
+        11.599999997997656,
+        16.30000000295695,
+        25.99999999802094,
+        8.800000003247987,
+        16.400000000430737,
+        23.099999998521525,
+        9.599999997590203,
+        16.30000000295695,
+        21.600000000034925,
+        12.69999999931315,
+        15.599999998812564,
+        21.899999999732245,
+        12.800000004062895,
+        15.299999999115244,
+        21.7999999949825,
+        12.300000002142042,
+        15.899999998509884,
+        22.100000001955777,
+        12.09999999991851,
+        16.00000000325963,
+        22.899999996297993,
+        10.300000001734588,
+        16.799999997601844,
+        23.50000000296859,
+        9.599999997590203,
+        16.800000004877802,
+        21.999999997206032,
+        11.200000000826549,
+        16.999999999825377,
+        22.100000001955777,
+        10.999999998603016,
+        16.59999999537831,
+        22.100000001955777,
+        10.999999998603016,
+        16.90000000235159,
+        22.299999996903352,
+        11.500000000523869,
+        16.20000000548316,
+        22.199999999429565,
+        12.499999997089617,
+        15.200000001641456,
+        23.300000000745058,
+        10.099999999511056,
+        16.700000000128057,
+        23.9000000001397,
+        8.999999998195563,
+        17.099999997299165,
+        21.70000000478467,
+        12.09999999991851,
+        16.199999998207204,
+        21.899999999732245,
+        11.400000003050081,
+        17.299999999522697,
+        21.49999999528518,
+        11.200000000826549,
+        16.700000000128057,
+        22.30000000417931,
+        11.399999995774124,
+        16.400000000430737,
+        23.000000001047738,
+        10.199999996984843,
+        16.700000000128057,
+        23.600000000442378,
+        12.200000004668254,
+        13.999999995576218,
+        21.899999999732245,
+        12.600000001839362,
+        15.800000001036096,
+        21.699999997508712,
+        10.999999998603016,
+        17.20000000204891,
+        22.00000000448199
+      ],
+      "method": {
+        "input": "Up/Down sent through Glasshouse remote control. Timing begins at the TV browser keydown handler.",
+        "keyToDomMs": "Time until the guide DOM reports the intended focus change.",
+        "keyToFrameMs": "Time until the first browser animation-frame callback after the focus change.",
+        "followingFrameMs": "Gap from the first to the second browser animation-frame callback.",
+        "idleFrameGapsMs": "120 animation-frame intervals while the same guide remained open without presses.",
+        "filter": "Compare phase and kind both within or both scroll. Within moves during the scroll phase positioned the focus at the viewport edge."
+      },
+      "moves": [
+        {
+          "id": 7,
+          "key": "up",
+          "keyToDomMs": 28.299999998125713,
+          "keyToFrameMs": 28.70000000257278,
+          "followingFrameMs": 60.99999999423744,
+          "phase": "within",
+          "commandMs": 61.06054200000017,
+          "kind": "within"
+        },
+        {
+          "id": 8,
+          "key": "down",
+          "keyToDomMs": 29.90000000136206,
+          "keyToFrameMs": 30.599999998230487,
+          "followingFrameMs": 60.199999999895226,
+          "phase": "within",
+          "commandMs": 61.286959000000024,
+          "kind": "within"
+        },
+        {
+          "id": 9,
+          "key": "up",
+          "keyToDomMs": 29.50000000419095,
+          "keyToFrameMs": 30.700000002980232,
+          "followingFrameMs": 81.09999999578577,
+          "phase": "within",
+          "commandMs": 61.10779199999979,
+          "kind": "within"
+        },
+        {
+          "id": 10,
+          "key": "down",
+          "keyToDomMs": 27.600000001257285,
+          "keyToFrameMs": 33.79999999742722,
+          "followingFrameMs": 65.0999999998021,
+          "phase": "within",
+          "commandMs": 60.28849999999966,
+          "kind": "within"
+        },
+        {
+          "id": 11,
+          "key": "up",
+          "keyToDomMs": 33.79999999742722,
+          "keyToFrameMs": 34.50000000157161,
+          "followingFrameMs": 58.79999999888241,
+          "phase": "within",
+          "commandMs": 60.16395800000009,
+          "kind": "within"
+        },
+        {
+          "id": 12,
+          "key": "down",
+          "keyToDomMs": 29.0000000022701,
+          "keyToFrameMs": 29.799999996612314,
+          "followingFrameMs": 58.30000000423752,
+          "phase": "within",
+          "commandMs": 58.93775000000005,
+          "kind": "within"
+        },
+        {
+          "id": 13,
+          "key": "up",
+          "keyToDomMs": 29.399999999441206,
+          "keyToFrameMs": 29.999999998835847,
+          "followingFrameMs": 59.5000000030268,
+          "phase": "within",
+          "commandMs": 59.60845900000004,
+          "kind": "within"
+        },
+        {
+          "id": 14,
+          "key": "down",
+          "keyToDomMs": 28.899999997520354,
+          "keyToFrameMs": 29.399999999441206,
+          "followingFrameMs": 63.60000000131549,
+          "phase": "within",
+          "commandMs": 60.2443330000001,
+          "kind": "within"
+        },
+        {
+          "id": 15,
+          "key": "up",
+          "keyToDomMs": 30.899999997927807,
+          "keyToFrameMs": 31.499999997322448,
+          "followingFrameMs": 66.1000000036438,
+          "phase": "within",
+          "commandMs": 59.32933300000013,
+          "kind": "within"
+        },
+        {
+          "id": 16,
+          "key": "down",
+          "keyToDomMs": 26.400000002468005,
+          "keyToFrameMs": 26.799999999639113,
+          "followingFrameMs": 55.29999999998836,
+          "phase": "within",
+          "commandMs": 61.47108299999991,
+          "kind": "within"
+        },
+        {
+          "id": 17,
+          "key": "up",
+          "keyToDomMs": 29.90000000136206,
+          "keyToFrameMs": 30.400000003282912,
+          "followingFrameMs": 57.200000002922025,
+          "phase": "within",
+          "commandMs": 59.71245900000031,
+          "kind": "within"
+        },
+        {
+          "id": 18,
+          "key": "down",
+          "keyToDomMs": 30.299999998533167,
+          "keyToFrameMs": 31.000000002677552,
+          "followingFrameMs": 62.099999995552935,
+          "phase": "within",
+          "commandMs": 59.57500000000073,
+          "kind": "within"
+        },
+        {
+          "id": 19,
+          "key": "up",
+          "keyToDomMs": 27.900000000954606,
+          "keyToFrameMs": 28.500000000349246,
+          "followingFrameMs": 61.0000000015134,
+          "phase": "within",
+          "commandMs": 60.261624999999185,
+          "kind": "within"
+        },
+        {
+          "id": 20,
+          "key": "down",
+          "keyToDomMs": 31.9999999992433,
+          "keyToFrameMs": 32.69999999611173,
+          "followingFrameMs": 57.40000000514556,
+          "phase": "within",
+          "commandMs": 59.19516600000043,
+          "kind": "within"
+        },
+        {
+          "id": 21,
+          "key": "up",
+          "keyToDomMs": 27.300000001559965,
+          "keyToFrameMs": 28.10000000317814,
+          "followingFrameMs": 61.69999999838183,
+          "phase": "within",
+          "commandMs": 59.356832999999824,
+          "kind": "within"
+        },
+        {
+          "id": 22,
+          "key": "down",
+          "keyToDomMs": 31.900000001769513,
+          "keyToFrameMs": 32.39999999641441,
+          "followingFrameMs": 64.90000000485452,
+          "phase": "within",
+          "commandMs": 59.22895900000003,
+          "kind": "within"
+        },
+        {
+          "id": 23,
+          "key": "up",
+          "keyToDomMs": 33.50000000500586,
+          "keyToFrameMs": 36.10000000480795,
+          "followingFrameMs": 59.39999999827705,
+          "phase": "within",
+          "commandMs": 59.776457999999366,
+          "kind": "within"
+        },
+        {
+          "id": 24,
+          "key": "down",
+          "keyToDomMs": 31.199999997625127,
+          "keyToFrameMs": 31.9999999992433,
+          "followingFrameMs": 58.19999999948777,
+          "phase": "within",
+          "commandMs": 59.357874999999694,
+          "kind": "within"
+        },
+        {
+          "id": 25,
+          "key": "up",
+          "keyToDomMs": 40.19999999582069,
+          "keyToFrameMs": 40.69999999774154,
+          "followingFrameMs": 58.19999999948777,
+          "phase": "within",
+          "commandMs": 62.98974999999973,
+          "kind": "within"
+        },
+        {
+          "id": 26,
+          "key": "down",
+          "keyToDomMs": 33.10000000055879,
+          "keyToFrameMs": 34.20000000187429,
+          "followingFrameMs": 60.499999999592546,
+          "phase": "within",
+          "commandMs": 59.36883399999988,
+          "kind": "within"
+        },
+        {
+          "id": 27,
+          "key": "up",
+          "keyToDomMs": 27.49999999650754,
+          "keyToFrameMs": 28.09999999590218,
+          "followingFrameMs": 56.40000000130385,
+          "phase": "within",
+          "commandMs": 58.780165999999554,
+          "kind": "within"
+        },
+        {
+          "id": 28,
+          "key": "down",
+          "keyToDomMs": 27.600000001257285,
+          "keyToFrameMs": 28.500000000349246,
+          "followingFrameMs": 58.100000002013985,
+          "phase": "within",
+          "commandMs": 58.10279200000059,
+          "kind": "within"
+        },
+        {
+          "id": 29,
+          "key": "up",
+          "keyToDomMs": 28.200000000651926,
+          "keyToFrameMs": 29.0000000022701,
+          "followingFrameMs": 61.39999999868451,
+          "phase": "within",
+          "commandMs": 59.23925000000054,
+          "kind": "within"
+        },
+        {
+          "id": 30,
+          "key": "down",
+          "keyToDomMs": 28.70000000257278,
+          "keyToFrameMs": 29.30000000196742,
+          "followingFrameMs": 60.70000000181608,
+          "phase": "within",
+          "commandMs": 59.565042000000176,
+          "kind": "within"
+        },
+        {
+          "id": 31,
+          "key": "up",
+          "keyToDomMs": 32.29999999894062,
+          "keyToFrameMs": 32.80000000086147,
+          "followingFrameMs": 68.39999999647262,
+          "phase": "within",
+          "commandMs": 59.52545800000007,
+          "kind": "within"
+        },
+        {
+          "id": 32,
+          "key": "down",
+          "keyToDomMs": 26.799999999639113,
+          "keyToFrameMs": 27.600000001257285,
+          "followingFrameMs": 62.59999999747379,
+          "phase": "within",
+          "commandMs": 59.49104200000056,
+          "kind": "within"
+        },
+        {
+          "id": 33,
+          "key": "up",
+          "keyToDomMs": 29.30000000196742,
+          "keyToFrameMs": 29.999999998835847,
+          "followingFrameMs": 62.79999999969732,
+          "phase": "within",
+          "commandMs": 59.521875000000364,
+          "kind": "within"
+        },
+        {
+          "id": 34,
+          "key": "down",
+          "keyToDomMs": 29.399999999441206,
+          "keyToFrameMs": 30.20000000105938,
+          "followingFrameMs": 56.699999993725214,
+          "phase": "within",
+          "commandMs": 68.10241700000006,
+          "kind": "within"
+        },
+        {
+          "id": 35,
+          "key": "up",
+          "keyToDomMs": 27.49999999650754,
+          "keyToFrameMs": 28.3999999955995,
+          "followingFrameMs": 61.400000005960464,
+          "phase": "within",
+          "commandMs": 61.9133329999986,
+          "kind": "within"
+        },
+        {
+          "id": 36,
+          "key": "down",
+          "keyToDomMs": 28.299999998125713,
+          "keyToFrameMs": 28.899999997520354,
+          "followingFrameMs": 55.20000000251457,
+          "phase": "within",
+          "commandMs": 59.505333000000974,
+          "kind": "within"
+        },
+        {
+          "id": 37,
+          "key": "up",
+          "keyToDomMs": 27.699999998731073,
+          "keyToFrameMs": 28.299999998125713,
+          "followingFrameMs": 56.20000000635628,
+          "phase": "within",
+          "commandMs": 59.48224999999911,
+          "kind": "within"
+        },
+        {
+          "id": 38,
+          "key": "down",
+          "keyToDomMs": 29.30000000196742,
+          "keyToFrameMs": 36.89999999915017,
+          "followingFrameMs": 61.99999999807915,
+          "phase": "within",
+          "commandMs": 65.96229200000016,
+          "kind": "within"
+        },
+        {
+          "id": 39,
+          "key": "up",
+          "keyToDomMs": 28.299999998125713,
+          "keyToFrameMs": 29.30000000196742,
+          "followingFrameMs": 58.09999999473803,
+          "phase": "within",
+          "commandMs": 59.76887499999975,
+          "kind": "within"
+        },
+        {
+          "id": 40,
+          "key": "down",
+          "keyToDomMs": 28.00000000570435,
+          "keyToFrameMs": 30.000000006111804,
+          "followingFrameMs": 60.299999997369014,
+          "phase": "within",
+          "commandMs": 59.055333999998766,
+          "kind": "within"
+        },
+        {
+          "id": 41,
+          "key": "up",
+          "keyToDomMs": 28.200000000651926,
+          "keyToFrameMs": 28.899999997520354,
+          "followingFrameMs": 66.30000000586733,
+          "phase": "within",
+          "commandMs": 59.91141600000083,
+          "kind": "within"
+        },
+        {
+          "id": 42,
+          "key": "down",
+          "keyToDomMs": 27.699999998731073,
+          "keyToFrameMs": 28.69999999529682,
+          "followingFrameMs": 59.600000000500586,
+          "phase": "within",
+          "commandMs": 60.701624999999694,
+          "kind": "within"
+        },
+        {
+          "id": 43,
+          "key": "down",
+          "keyToDomMs": 29.59999999438878,
+          "keyToFrameMs": 30.299999998533167,
+          "followingFrameMs": 97.79999999591382,
+          "phase": "scroll",
+          "commandMs": 64.43224999999984,
+          "kind": "scroll"
+        },
+        {
+          "id": 44,
+          "key": "down",
+          "keyToDomMs": 30.600000005506445,
+          "keyToFrameMs": 31.500000004598405,
+          "followingFrameMs": 89.99999999650754,
+          "phase": "scroll",
+          "commandMs": 59.47583399999894,
+          "kind": "scroll"
+        },
+        {
+          "id": 45,
+          "key": "down",
+          "keyToDomMs": 32.799999993585516,
+          "keyToFrameMs": 33.29999999550637,
+          "followingFrameMs": 92.60000000358559,
+          "phase": "scroll",
+          "commandMs": 59.281833000000915,
+          "kind": "scroll"
+        },
+        {
+          "id": 46,
+          "key": "down",
+          "keyToDomMs": 34.80000000126893,
+          "keyToFrameMs": 36.00000000005821,
+          "followingFrameMs": 120.69999999948777,
+          "phase": "scroll",
+          "commandMs": 60.726457999999184,
+          "kind": "scroll"
+        },
+        {
+          "id": 47,
+          "key": "down",
+          "keyToDomMs": 34.299999999348074,
+          "keyToFrameMs": 35.499999998137355,
+          "followingFrameMs": 96.70000000187429,
+          "phase": "scroll",
+          "commandMs": 59.48308399999951,
+          "kind": "scroll"
+        },
+        {
+          "id": 48,
+          "key": "down",
+          "keyToDomMs": 36.999999996623956,
+          "keyToFrameMs": 38.199999995413236,
+          "followingFrameMs": 97.0999999990454,
+          "phase": "scroll",
+          "commandMs": 59.99683399999958,
+          "kind": "scroll"
+        },
+        {
+          "id": 49,
+          "key": "down",
+          "keyToDomMs": 33.699999999953434,
+          "keyToFrameMs": 34.70000000379514,
+          "followingFrameMs": 92.59999999630963,
+          "phase": "scroll",
+          "commandMs": 59.36475000000064,
+          "kind": "scroll"
+        },
+        {
+          "id": 50,
+          "key": "down",
+          "keyToDomMs": 29.20000000449363,
+          "keyToFrameMs": 30.100000003585592,
+          "followingFrameMs": 82.7999999964959,
+          "phase": "scroll",
+          "commandMs": 60.882666999999856,
+          "kind": "scroll"
+        },
+        {
+          "id": 51,
+          "key": "down",
+          "keyToDomMs": 28.00000000570435,
+          "keyToFrameMs": 34.50000000157161,
+          "followingFrameMs": 88.30000000307336,
+          "phase": "scroll",
+          "commandMs": 64.3418330000004,
+          "kind": "scroll"
+        },
+        {
+          "id": 52,
+          "key": "down",
+          "keyToDomMs": 29.099999999743886,
+          "keyToFrameMs": 36.399999997229315,
+          "followingFrameMs": 91.8999999994412,
+          "phase": "scroll",
+          "commandMs": 61.662374999999884,
+          "kind": "scroll"
+        },
+        {
+          "id": 53,
+          "key": "down",
+          "keyToDomMs": 27.500000003783498,
+          "keyToFrameMs": 33.90000000217697,
+          "followingFrameMs": 87.59999999892898,
+          "phase": "scroll",
+          "commandMs": 59.83166600000004,
+          "kind": "scroll"
+        },
+        {
+          "id": 54,
+          "key": "down",
+          "keyToDomMs": 24.40000000206055,
+          "keyToFrameMs": 35.00000000349246,
+          "followingFrameMs": 83.69999999558786,
+          "phase": "scroll",
+          "commandMs": 59.45366699999977,
+          "kind": "scroll"
+        },
+        {
+          "id": 55,
+          "key": "down",
+          "keyToDomMs": 31.299999995098915,
+          "keyToFrameMs": 32.29999999894062,
+          "followingFrameMs": 76.79999999527354,
+          "phase": "scroll",
+          "commandMs": 61.28599999999824,
+          "kind": "scroll"
+        },
+        {
+          "id": 56,
+          "key": "down",
+          "keyToDomMs": 24.79999999923166,
+          "keyToFrameMs": 30.899999997927807,
+          "followingFrameMs": 74.89999999961583,
+          "phase": "scroll",
+          "commandMs": 60.383874999999534,
+          "kind": "scroll"
+        },
+        {
+          "id": 57,
+          "key": "down",
+          "keyToDomMs": 31.000000002677552,
+          "keyToFrameMs": 32.29999999894062,
+          "followingFrameMs": 77.49999999941792,
+          "phase": "scroll",
+          "commandMs": 61.31179200000042,
+          "kind": "scroll"
+        },
+        {
+          "id": 58,
+          "key": "down",
+          "keyToDomMs": 25.69999999832362,
+          "keyToFrameMs": 26.200000000244472,
+          "followingFrameMs": 79.29999999760184,
+          "phase": "scroll",
+          "commandMs": 60.08395799999926,
+          "kind": "scroll"
+        },
+        {
+          "id": 59,
+          "key": "down",
+          "keyToDomMs": 27.599999993981328,
+          "keyToFrameMs": 34.09999999712454,
+          "followingFrameMs": 90.60000000317814,
+          "phase": "scroll",
+          "commandMs": 62.50633300000118,
+          "kind": "scroll"
+        },
+        {
+          "id": 60,
+          "key": "down",
+          "keyToDomMs": 28.800000000046566,
+          "keyToFrameMs": 29.60000000166474,
+          "followingFrameMs": 73.79999999830034,
+          "phase": "scroll",
+          "commandMs": 63.92925000000105,
+          "kind": "scroll"
+        },
+        {
+          "id": 61,
+          "key": "up",
+          "keyToDomMs": 23.20000000327127,
+          "keyToFrameMs": 29.999999998835847,
+          "followingFrameMs": 50.200000005133916,
+          "phase": "scroll",
+          "commandMs": 60.56495800000084,
+          "kind": "within"
+        },
+        {
+          "id": 62,
+          "key": "up",
+          "keyToDomMs": 22.00000000448199,
+          "keyToFrameMs": 22.700000001350418,
+          "followingFrameMs": 48.09999999997672,
+          "phase": "scroll",
+          "commandMs": 60.190708000000086,
+          "kind": "within"
+        },
+        {
+          "id": 63,
+          "key": "up",
+          "keyToDomMs": 27.300000001559965,
+          "keyToFrameMs": 27.800000003480818,
+          "followingFrameMs": 60.199999999895226,
+          "phase": "scroll",
+          "commandMs": 60.89600000000064,
+          "kind": "within"
+        },
+        {
+          "id": 64,
+          "key": "up",
+          "keyToDomMs": 25.00000000145519,
+          "keyToFrameMs": 25.800000003073364,
+          "followingFrameMs": 53.69999999675201,
+          "phase": "scroll",
+          "commandMs": 60.45433299999968,
+          "kind": "within"
+        },
+        {
+          "id": 65,
+          "key": "up",
+          "keyToDomMs": 27.999999998428393,
+          "keyToFrameMs": 28.500000000349246,
+          "followingFrameMs": 56.10000000160653,
+          "phase": "scroll",
+          "commandMs": 60.652000000000044,
+          "kind": "within"
+        },
+        {
+          "id": 66,
+          "key": "up",
+          "keyToDomMs": 26.000000005296897,
+          "keyToFrameMs": 27.200000004086178,
+          "followingFrameMs": 53.39999999705469,
+          "phase": "scroll",
+          "commandMs": 68.97529199999917,
+          "kind": "within"
+        },
+        {
+          "id": 67,
+          "key": "up",
+          "keyToDomMs": 24.699999994481914,
+          "keyToFrameMs": 32.39999999641441,
+          "followingFrameMs": 60.599999997066334,
+          "phase": "scroll",
+          "commandMs": 61.2783330000002,
+          "kind": "within"
+        },
+        {
+          "id": 68,
+          "key": "up",
+          "keyToDomMs": 30.20000000105938,
+          "keyToFrameMs": 31.000000002677552,
+          "followingFrameMs": 51.99999999604188,
+          "phase": "scroll",
+          "commandMs": 60.15949999999975,
+          "kind": "scroll"
+        },
+        {
+          "id": 69,
+          "key": "up",
+          "keyToDomMs": 26.499999999941792,
+          "keyToFrameMs": 27.000000001862645,
+          "followingFrameMs": 49.999999995634425,
+          "phase": "scroll",
+          "commandMs": 60.05774999999994,
+          "kind": "scroll"
+        },
+        {
+          "id": 70,
+          "key": "up",
+          "keyToDomMs": 24.899999996705446,
+          "keyToFrameMs": 32.29999999894062,
+          "followingFrameMs": 59.5000000030268,
+          "phase": "scroll",
+          "commandMs": 60.774499999999534,
+          "kind": "scroll"
+        },
+        {
+          "id": 71,
+          "key": "up",
+          "keyToDomMs": 25.00000000145519,
+          "keyToFrameMs": 25.800000003073364,
+          "followingFrameMs": 49.59999999846332,
+          "phase": "scroll",
+          "commandMs": 62.673249999999825,
+          "kind": "scroll"
+        },
+        {
+          "id": 72,
+          "key": "up",
+          "keyToDomMs": 25.00000000145519,
+          "keyToFrameMs": 31.799999997019768,
+          "followingFrameMs": 56.49999999877764,
+          "phase": "scroll",
+          "commandMs": 60.305082999999286,
+          "kind": "scroll"
+        },
+        {
+          "id": 73,
+          "key": "up",
+          "keyToDomMs": 24.79999999923166,
+          "keyToFrameMs": 25.199999996402767,
+          "followingFrameMs": 50.500000004831236,
+          "phase": "scroll",
+          "commandMs": 60.66345799999908,
+          "kind": "scroll"
+        },
+        {
+          "id": 74,
+          "key": "up",
+          "keyToDomMs": 25.799999995797407,
+          "keyToFrameMs": 31.9999999992433,
+          "followingFrameMs": 55.59999999968568,
+          "phase": "scroll",
+          "commandMs": 60.74829200000022,
+          "kind": "scroll"
+        },
+        {
+          "id": 75,
+          "key": "up",
+          "keyToDomMs": 25.100000006204937,
+          "keyToFrameMs": 26.100000002770685,
+          "followingFrameMs": 46.50000000401633,
+          "phase": "scroll",
+          "commandMs": 61.001124999998865,
+          "kind": "scroll"
+        },
+        {
+          "id": 76,
+          "key": "up",
+          "keyToDomMs": 23.999999997613486,
+          "keyToFrameMs": 24.79999999923166,
+          "followingFrameMs": 54.59999999584397,
+          "phase": "scroll",
+          "commandMs": 60.29204100000061,
+          "kind": "scroll"
+        },
+        {
+          "id": 77,
+          "key": "up",
+          "keyToDomMs": 24.800000006507616,
+          "keyToFrameMs": 25.400000005902257,
+          "followingFrameMs": 62.59999999747379,
+          "phase": "scroll",
+          "commandMs": 61.24187499999971,
+          "kind": "scroll"
+        },
+        {
+          "id": 78,
+          "key": "up",
+          "keyToDomMs": 29.0000000022701,
+          "keyToFrameMs": 29.60000000166474,
+          "followingFrameMs": 61.39999999868451,
+          "phase": "scroll",
+          "commandMs": 60.944541999997455,
+          "kind": "scroll"
+        },
+        {
+          "id": 79,
+          "key": "up",
+          "keyToDomMs": 29.90000000136206,
+          "keyToFrameMs": 30.80000000045402,
+          "followingFrameMs": 62.10000000282889,
+          "phase": "scroll",
+          "commandMs": 64.89837500000067,
+          "kind": "scroll"
+        },
+        {
+          "id": 80,
+          "key": "up",
+          "keyToDomMs": 38.30000000016298,
+          "keyToFrameMs": 39.60000000370201,
+          "followingFrameMs": 68.50000000122236,
+          "phase": "scroll",
+          "commandMs": 60.70054100000198,
+          "kind": "scroll"
+        },
+        {
+          "id": 81,
+          "key": "up",
+          "keyToDomMs": 29.30000000196742,
+          "keyToFrameMs": 36.20000000228174,
+          "followingFrameMs": 73.5999999960768,
+          "phase": "scroll",
+          "commandMs": 59.58250000000044,
+          "kind": "scroll"
+        },
+        {
+          "id": 82,
+          "key": "up",
+          "keyToDomMs": 32.09999999671709,
+          "keyToFrameMs": 33.099999993282836,
+          "followingFrameMs": 62.40000000252621,
+          "phase": "scroll",
+          "commandMs": 60.24200000000201,
+          "kind": "scroll"
+        },
+        {
+          "id": 83,
+          "key": "up",
+          "keyToDomMs": 31.199999997625127,
+          "keyToFrameMs": 31.9999999992433,
+          "followingFrameMs": 67.30000000243308,
+          "phase": "scroll",
+          "commandMs": 60.72691599999962,
+          "kind": "scroll"
+        },
+        {
+          "id": 84,
+          "key": "up",
+          "keyToDomMs": 28.899999997520354,
+          "keyToFrameMs": 34.899999998742715,
+          "followingFrameMs": 58.49999999918509,
+          "phase": "scroll",
+          "commandMs": 59.335707999998704,
+          "kind": "scroll"
+        },
+        {
+          "id": 85,
+          "key": "up",
+          "keyToDomMs": 34.1000000044005,
+          "keyToFrameMs": 35.00000000349246,
+          "followingFrameMs": 63.49999999656575,
+          "phase": "scroll",
+          "commandMs": 60.07695799999783,
+          "kind": "scroll"
+        }
+      ]
+    },
+    "after": {
+      "betweenKeys": 220,
+      "idleFrameGapsMs": [
+        19.200000002456363,
+        19.39999999740394,
+        11.400000003050081,
+        16.400000000430737,
+        26.400000002468005,
+        7.299999997485429,
+        16.400000000430737,
+        21.399999997811392,
+        12.500000004365575,
+        15.899999998509884,
+        21.899999999732245,
+        13.399999996181577,
+        14.999999999417923,
+        22.60000000387663,
+        10.900000001129229,
+        16.29999999568099,
+        23.80000000266591,
+        10.000000002037268,
+        15.899999998509884,
+        22.499999999126885,
+        11.400000003050081,
+        16.29999999568099,
+        22.00000000448199,
+        13.199999993958045,
+        16.00000000325963,
+        20.89999999589054,
+        11.100000003352761,
+        16.700000000128057,
+        22.199999999429565,
+        12.300000002142042,
+        15.699999996286351,
+        23.300000000745058,
+        10.800000003655441,
+        15.899999998509884,
+        21.399999997811392,
+        12.900000001536682,
+        15.700000003562309,
+        21.699999997508712,
+        12.499999997089617,
+        15.899999998509884,
+        22.200000006705523,
+        10.59999999415595,
+        17.299999999522697,
+        23.300000000745058,
+        10.2000000042608,
+        16.199999998207204,
+        21.800000002258457,
+        11.699999995471444,
+        16.700000000128057,
+        21.600000000034925,
+        12.600000001839362,
+        15.800000001036096,
+        22.100000001955777,
+        11.800000000221189,
+        15.999999995983671,
+        22.400000001653098,
+        12.300000002142042,
+        15.299999999115244,
+        25.30000000115251,
+        8.49999999627471,
+        16.199999998207204,
+        22.30000000417931,
+        10.900000001129229,
+        17.099999997299165,
+        21.800000002258457,
+        11.500000000523869,
+        16.400000000430737,
+        21.899999999732245,
+        11.999999995168764,
+        16.00000000325963,
+        29.799999996612314,
+        5.000000004656613,
+        15.199999994365498,
+        23.000000001047738,
+        11.100000003352761,
+        15.899999998509884,
+        21.600000000034925,
+        11.700000002747402,
+        16.400000000430737,
+        22.299999996903352,
+        11.400000003050081,
+        16.39999999315478,
+        22.400000001653098,
+        12.69999999931315,
+        18.000000003667083,
+        20.19999999902211,
+        14.699999999720603,
+        12.000000002444722,
+        22.09999999467982,
+        11.400000003050081,
+        16.60000000265427,
+        21.999999997206032,
+        11.700000002747402,
+        16.29999999568099,
+        22.199999999429565,
+        11.300000005576294,
+        16.799999997601844,
+        22.100000001955777,
+        11.299999998300336,
+        16.400000000430737,
+        23.600000000442378,
+        10.099999999511056,
+        16.199999998207204,
+        23.9000000001397,
+        10.000000002037268,
+        15.899999998509884,
+        22.100000001955777,
+        12.09999999991851,
+        15.999999995983671,
+        21.899999999732245,
+        11.600000005273614,
+        16.59999999537831,
+        24.19999999983702,
+        9.90000000456348,
+        15.999999995983671,
+        21.600000000034925,
+        11.800000000221189,
+        16.60000000265427,
+        23.399999998218846,
+        11.800000000221189
+      ],
+      "method": {
+        "input": "Up/Down sent through Glasshouse remote control. Timing begins at the TV browser keydown handler.",
+        "keyToDomMs": "Time until the guide DOM reports the intended focus change.",
+        "keyToFrameMs": "Time until the first browser animation-frame callback after the focus change.",
+        "followingFrameMs": "Gap from the first to the second browser animation-frame callback.",
+        "idleFrameGapsMs": "120 animation-frame intervals while the same guide remained open without presses.",
+        "filter": "Compare phase and kind both within or both scroll. Within moves during the scroll phase positioned the focus at the viewport edge."
+      },
+      "moves": [
+        {
+          "id": 14,
+          "key": "up",
+          "keyToDomMs": 11.200000000826549,
+          "keyToFrameMs": 12.300000002142042,
+          "followingFrameMs": 29.199999997217674,
+          "phase": "within",
+          "commandMs": 60.70862500000021,
+          "kind": "within"
+        },
+        {
+          "id": 15,
+          "key": "down",
+          "keyToDomMs": 10.900000001129229,
+          "keyToFrameMs": 11.700000002747402,
+          "followingFrameMs": 17.099999997299165,
+          "phase": "within",
+          "commandMs": 60.3316249999998,
+          "kind": "within"
+        },
+        {
+          "id": 16,
+          "key": "up",
+          "keyToDomMs": 10.700000006181654,
+          "keyToFrameMs": 20.600000003469177,
+          "followingFrameMs": 21.699999997508712,
+          "phase": "within",
+          "commandMs": 61.06154199999992,
+          "kind": "within"
+        },
+        {
+          "id": 17,
+          "key": "down",
+          "keyToDomMs": 8.399999998800922,
+          "keyToFrameMs": 23.80000000266591,
+          "followingFrameMs": 19.800000001851004,
+          "phase": "within",
+          "commandMs": 61.81070799999998,
+          "kind": "within"
+        },
+        {
+          "id": 18,
+          "key": "up",
+          "keyToDomMs": 12.499999997089617,
+          "keyToFrameMs": 13.400000003457535,
+          "followingFrameMs": 22.69999999407446,
+          "phase": "within",
+          "commandMs": 60.9774580000003,
+          "kind": "within"
+        },
+        {
+          "id": 19,
+          "key": "down",
+          "keyToDomMs": 9.400000002642628,
+          "keyToFrameMs": 10.199999996984843,
+          "followingFrameMs": 24.900000003981404,
+          "phase": "within",
+          "commandMs": 60.523834000000534,
+          "kind": "within"
+        },
+        {
+          "id": 20,
+          "key": "up",
+          "keyToDomMs": 9.799999999813735,
+          "keyToFrameMs": 10.600000001431908,
+          "followingFrameMs": 17.399999996996485,
+          "phase": "within",
+          "commandMs": 60.54166600000008,
+          "kind": "within"
+        },
+        {
+          "id": 21,
+          "key": "down",
+          "keyToDomMs": 9.39999999536667,
+          "keyToFrameMs": 10.199999996984843,
+          "followingFrameMs": 27.000000001862645,
+          "phase": "within",
+          "commandMs": 60.089082999999846,
+          "kind": "within"
+        },
+        {
+          "id": 22,
+          "key": "up",
+          "keyToDomMs": 9.700000002339948,
+          "keyToFrameMs": 10.300000001734588,
+          "followingFrameMs": 20.900000003166497,
+          "phase": "within",
+          "commandMs": 59.536291999999776,
+          "kind": "within"
+        },
+        {
+          "id": 23,
+          "key": "down",
+          "keyToDomMs": 9.200000000419095,
+          "keyToFrameMs": 14.899999994668178,
+          "followingFrameMs": 18.10000000114087,
+          "phase": "within",
+          "commandMs": 59.94654200000059,
+          "kind": "within"
+        },
+        {
+          "id": 24,
+          "key": "up",
+          "keyToDomMs": 9.69999999506399,
+          "keyToFrameMs": 10.29999999445863,
+          "followingFrameMs": 22.100000001955777,
+          "phase": "within",
+          "commandMs": 60.71858399999928,
+          "kind": "within"
+        },
+        {
+          "id": 25,
+          "key": "down",
+          "keyToDomMs": 8.800000003247987,
+          "keyToFrameMs": 15.200000001641456,
+          "followingFrameMs": 19.99999999679858,
+          "phase": "within",
+          "commandMs": 60.398459,
+          "kind": "within"
+        },
+        {
+          "id": 26,
+          "key": "up",
+          "keyToDomMs": 9.500000000116415,
+          "keyToFrameMs": 10.600000001431908,
+          "followingFrameMs": 22.700000001350418,
+          "phase": "within",
+          "commandMs": 61.105125000000044,
+          "kind": "within"
+        },
+        {
+          "id": 27,
+          "key": "down",
+          "keyToDomMs": 11.599999997997656,
+          "keyToFrameMs": 12.600000001839362,
+          "followingFrameMs": 18.299999996088445,
+          "phase": "within",
+          "commandMs": 60.266333000000486,
+          "kind": "within"
+        },
+        {
+          "id": 28,
+          "key": "up",
+          "keyToDomMs": 9.100000002945308,
+          "keyToFrameMs": 9.899999997287523,
+          "followingFrameMs": 27.800000003480818,
+          "phase": "within",
+          "commandMs": 60.9083329999994,
+          "kind": "within"
+        },
+        {
+          "id": 29,
+          "key": "down",
+          "keyToDomMs": 10.59999999415595,
+          "keyToFrameMs": 11.599999997997656,
+          "followingFrameMs": 21.999999997206032,
+          "phase": "within",
+          "commandMs": 61.012000000000626,
+          "kind": "within"
+        },
+        {
+          "id": 30,
+          "key": "up",
+          "keyToDomMs": 10.600000001431908,
+          "keyToFrameMs": 17.899999998917338,
+          "followingFrameMs": 19.00000000023283,
+          "phase": "within",
+          "commandMs": 62.78312499999993,
+          "kind": "within"
+        },
+        {
+          "id": 31,
+          "key": "down",
+          "keyToDomMs": 12.199999997392297,
+          "keyToFrameMs": 12.900000001536682,
+          "followingFrameMs": 26.399999995192047,
+          "phase": "within",
+          "commandMs": 62.01066700000047,
+          "kind": "within"
+        },
+        {
+          "id": 32,
+          "key": "up",
+          "keyToDomMs": 10.099999999511056,
+          "keyToFrameMs": 10.900000001129229,
+          "followingFrameMs": 17.700000003969762,
+          "phase": "within",
+          "commandMs": 60.257041999999274,
+          "kind": "within"
+        },
+        {
+          "id": 33,
+          "key": "down",
+          "keyToDomMs": 7.899999996880069,
+          "keyToFrameMs": 8.49999999627471,
+          "followingFrameMs": 24.49999999953434,
+          "phase": "within",
+          "commandMs": 62.17387500000041,
+          "kind": "within"
+        },
+        {
+          "id": 34,
+          "key": "up",
+          "keyToDomMs": 10.799999996379483,
+          "keyToFrameMs": 11.800000000221189,
+          "followingFrameMs": 18.299999996088445,
+          "phase": "within",
+          "commandMs": 59.79691599999933,
+          "kind": "within"
+        },
+        {
+          "id": 35,
+          "key": "down",
+          "keyToDomMs": 9.299999997892883,
+          "keyToFrameMs": 20.100000001548324,
+          "followingFrameMs": 24.70000000175787,
+          "phase": "within",
+          "commandMs": 60.378458999999566,
+          "kind": "within"
+        },
+        {
+          "id": 36,
+          "key": "up",
+          "keyToDomMs": 10.499999996682163,
+          "keyToFrameMs": 11.399999995774124,
+          "followingFrameMs": 27.099999999336433,
+          "phase": "within",
+          "commandMs": 62.661041999999725,
+          "kind": "within"
+        },
+        {
+          "id": 37,
+          "key": "down",
+          "keyToDomMs": 12.499999997089617,
+          "keyToFrameMs": 13.200000001234002,
+          "followingFrameMs": 17.399999996996485,
+          "phase": "within",
+          "commandMs": 61.27558300000055,
+          "kind": "within"
+        },
+        {
+          "id": 38,
+          "key": "up",
+          "keyToDomMs": 8.79999999597203,
+          "keyToFrameMs": 9.599999997590203,
+          "followingFrameMs": 27.999999998428393,
+          "phase": "within",
+          "commandMs": 65.9479169999995,
+          "kind": "within"
+        },
+        {
+          "id": 39,
+          "key": "down",
+          "keyToDomMs": 9.500000000116415,
+          "keyToFrameMs": 10.099999999511056,
+          "followingFrameMs": 24.79999999923166,
+          "phase": "within",
+          "commandMs": 64.45545800000036,
+          "kind": "within"
+        },
+        {
+          "id": 40,
+          "key": "up",
+          "keyToDomMs": 11.300000005576294,
+          "keyToFrameMs": 12.300000002142042,
+          "followingFrameMs": 18.300000003364403,
+          "phase": "within",
+          "commandMs": 60.08866699999999,
+          "kind": "within"
+        },
+        {
+          "id": 41,
+          "key": "down",
+          "keyToDomMs": 9.200000000419095,
+          "keyToFrameMs": 10.000000002037268,
+          "followingFrameMs": 24.600000004284084,
+          "phase": "within",
+          "commandMs": 60.27937500000007,
+          "kind": "within"
+        },
+        {
+          "id": 42,
+          "key": "up",
+          "keyToDomMs": 16.100000000733417,
+          "keyToFrameMs": 16.700000000128057,
+          "followingFrameMs": 21.699999997508712,
+          "phase": "within",
+          "commandMs": 82.86458399999901,
+          "kind": "within"
+        },
+        {
+          "id": 43,
+          "key": "down",
+          "keyToDomMs": 13.300000005983748,
+          "keyToFrameMs": 13.900000005378388,
+          "followingFrameMs": 25.799999995797407,
+          "phase": "within",
+          "commandMs": 65.65745799999968,
+          "kind": "within"
+        },
+        {
+          "id": 44,
+          "key": "up",
+          "keyToDomMs": 19.39999999740394,
+          "keyToFrameMs": 20.49999999871943,
+          "followingFrameMs": 35.30000000318978,
+          "phase": "within",
+          "commandMs": 60.229707999998936,
+          "kind": "within"
+        },
+        {
+          "id": 45,
+          "key": "down",
+          "keyToDomMs": 9.500000000116415,
+          "keyToFrameMs": 22.299999996903352,
+          "followingFrameMs": 19.100000004982576,
+          "phase": "within",
+          "commandMs": 59.79437499999949,
+          "kind": "within"
+        },
+        {
+          "id": 46,
+          "key": "up",
+          "keyToDomMs": 8.900000000721775,
+          "keyToFrameMs": 9.39999999536667,
+          "followingFrameMs": 25.500000003376044,
+          "phase": "within",
+          "commandMs": 60.40837499999907,
+          "kind": "within"
+        },
+        {
+          "id": 47,
+          "key": "down",
+          "keyToDomMs": 10.59999999415595,
+          "keyToFrameMs": 11.599999997997656,
+          "followingFrameMs": 19.200000002456363,
+          "phase": "within",
+          "commandMs": 62.91016599999966,
+          "kind": "within"
+        },
+        {
+          "id": 48,
+          "key": "up",
+          "keyToDomMs": 8.300000001327135,
+          "keyToFrameMs": 34.39999999682186,
+          "followingFrameMs": 23.300000000745058,
+          "phase": "within",
+          "commandMs": 60.66683399999965,
+          "kind": "within"
+        },
+        {
+          "id": 49,
+          "key": "down",
+          "keyToDomMs": 15.599999998812564,
+          "keyToFrameMs": 16.400000000430737,
+          "followingFrameMs": 28.800000000046566,
+          "phase": "within",
+          "commandMs": 60.24274999999943,
+          "kind": "within"
+        },
+        {
+          "id": 50,
+          "key": "down",
+          "keyToDomMs": 23.799999995389953,
+          "keyToFrameMs": 30.899999997927807,
+          "followingFrameMs": 85.20000000135042,
+          "phase": "scroll",
+          "commandMs": 60.19458300000042,
+          "kind": "scroll"
+        },
+        {
+          "id": 51,
+          "key": "down",
+          "keyToDomMs": 29.699999999138527,
+          "keyToFrameMs": 35.89999999530846,
+          "followingFrameMs": 97.0999999990454,
+          "phase": "scroll",
+          "commandMs": 64.08308399999987,
+          "kind": "scroll"
+        },
+        {
+          "id": 52,
+          "key": "down",
+          "keyToDomMs": 35.499999998137355,
+          "keyToFrameMs": 43.79999999946449,
+          "followingFrameMs": 101.50000000430737,
+          "phase": "scroll",
+          "commandMs": 59.501625000000786,
+          "kind": "scroll"
+        },
+        {
+          "id": 53,
+          "key": "down",
+          "keyToDomMs": 29.50000000419095,
+          "keyToFrameMs": 30.000000006111804,
+          "followingFrameMs": 103.49999999743886,
+          "phase": "scroll",
+          "commandMs": 66.54987499999879,
+          "kind": "scroll"
+        },
+        {
+          "id": 54,
+          "key": "down",
+          "keyToDomMs": 40.000000000873115,
+          "keyToFrameMs": 41.40000000188593,
+          "followingFrameMs": 105.49999999784632,
+          "phase": "scroll",
+          "commandMs": 60.727999999999156,
+          "kind": "scroll"
+        },
+        {
+          "id": 55,
+          "key": "down",
+          "keyToDomMs": 33.79999999742722,
+          "keyToFrameMs": 40.0999999983469,
+          "followingFrameMs": 152.00000000186265,
+          "phase": "scroll",
+          "commandMs": 65.5694999999996,
+          "kind": "scroll"
+        },
+        {
+          "id": 56,
+          "key": "down",
+          "keyToDomMs": 32.29999999894062,
+          "keyToFrameMs": 32.700000003387686,
+          "followingFrameMs": 84.69999999942956,
+          "phase": "scroll",
+          "commandMs": 61.52666599999975,
+          "kind": "scroll"
+        },
+        {
+          "id": 57,
+          "key": "down",
+          "keyToDomMs": 32.499999993888196,
+          "keyToFrameMs": 32.99999999580905,
+          "followingFrameMs": 85.80000000074506,
+          "phase": "scroll",
+          "commandMs": 63.30412500000057,
+          "kind": "scroll"
+        },
+        {
+          "id": 58,
+          "key": "down",
+          "keyToDomMs": 23.2999999934691,
+          "keyToFrameMs": 32.69999999611173,
+          "followingFrameMs": 83.10000000346918,
+          "phase": "scroll",
+          "commandMs": 61.390167000001384,
+          "kind": "scroll"
+        },
+        {
+          "id": 59,
+          "key": "down",
+          "keyToDomMs": 28.00000000570435,
+          "keyToFrameMs": 35.30000000318978,
+          "followingFrameMs": 83.8000000003376,
+          "phase": "scroll",
+          "commandMs": 62.418917000000874,
+          "kind": "scroll"
+        },
+        {
+          "id": 60,
+          "key": "down",
+          "keyToDomMs": 25.3999999986263,
+          "keyToFrameMs": 31.799999997019768,
+          "followingFrameMs": 88.30000000307336,
+          "phase": "scroll",
+          "commandMs": 63.610624999999345,
+          "kind": "scroll"
+        },
+        {
+          "id": 61,
+          "key": "down",
+          "keyToDomMs": 23.9000000001397,
+          "keyToFrameMs": 32.80000000086147,
+          "followingFrameMs": 73.40000000112923,
+          "phase": "scroll",
+          "commandMs": 60.0525000000016,
+          "kind": "scroll"
+        },
+        {
+          "id": 62,
+          "key": "down",
+          "keyToDomMs": 24.19999999983702,
+          "keyToFrameMs": 30.5000000007567,
+          "followingFrameMs": 76.39999999810243,
+          "phase": "scroll",
+          "commandMs": 59.902916999999434,
+          "kind": "scroll"
+        },
+        {
+          "id": 63,
+          "key": "down",
+          "keyToDomMs": 30.80000000045402,
+          "keyToFrameMs": 41.199999999662396,
+          "followingFrameMs": 82.90000000124564,
+          "phase": "scroll",
+          "commandMs": 68.85341599999992,
+          "kind": "scroll"
+        },
+        {
+          "id": 64,
+          "key": "down",
+          "keyToDomMs": 23.50000000296859,
+          "keyToFrameMs": 31.199999997625127,
+          "followingFrameMs": 83.50000000064028,
+          "phase": "scroll",
+          "commandMs": 60.747582999998485,
+          "kind": "scroll"
+        },
+        {
+          "id": 65,
+          "key": "down",
+          "keyToDomMs": 31.69999999954598,
+          "keyToFrameMs": 32.199999994190875,
+          "followingFrameMs": 85.40000000357395,
+          "phase": "scroll",
+          "commandMs": 59.13891700000022,
+          "kind": "scroll"
+        },
+        {
+          "id": 66,
+          "key": "down",
+          "keyToDomMs": 27.900000000954606,
+          "keyToFrameMs": 35.10000000096625,
+          "followingFrameMs": 77.89999999658903,
+          "phase": "scroll",
+          "commandMs": 60.79437499999949,
+          "kind": "scroll"
+        },
+        {
+          "id": 67,
+          "key": "down",
+          "keyToDomMs": 28.200000000651926,
+          "keyToFrameMs": 28.500000000349246,
+          "followingFrameMs": 81.09999999578577,
+          "phase": "scroll",
+          "commandMs": 59.83991700000115,
+          "kind": "scroll"
+        },
+        {
+          "id": 68,
+          "key": "up",
+          "keyToDomMs": 8.500000003550667,
+          "keyToFrameMs": 18.900000002759043,
+          "followingFrameMs": 18.70000000053551,
+          "phase": "scroll",
+          "commandMs": 59.8336249999993,
+          "kind": "within"
+        },
+        {
+          "id": 69,
+          "key": "up",
+          "keyToDomMs": 8.79999999597203,
+          "keyToFrameMs": 9.69999999506399,
+          "followingFrameMs": 23.9000000001397,
+          "phase": "scroll",
+          "commandMs": 59.92916700000205,
+          "kind": "within"
+        },
+        {
+          "id": 70,
+          "key": "up",
+          "keyToDomMs": 10.600000001431908,
+          "keyToFrameMs": 11.500000000523869,
+          "followingFrameMs": 17.80000000144355,
+          "phase": "scroll",
+          "commandMs": 59.5926670000008,
+          "kind": "within"
+        },
+        {
+          "id": 71,
+          "key": "up",
+          "keyToDomMs": 7.2000000000116415,
+          "keyToFrameMs": 7.999999994353857,
+          "followingFrameMs": 25.00000000145519,
+          "phase": "scroll",
+          "commandMs": 59.80133399999977,
+          "kind": "within"
+        },
+        {
+          "id": 72,
+          "key": "up",
+          "keyToDomMs": 11.599999997997656,
+          "keyToFrameMs": 12.69999999931315,
+          "followingFrameMs": 23.80000000266591,
+          "phase": "scroll",
+          "commandMs": 60.007291999998415,
+          "kind": "within"
+        },
+        {
+          "id": 73,
+          "key": "up",
+          "keyToDomMs": 7.300000004761387,
+          "keyToFrameMs": 17.400000004272442,
+          "followingFrameMs": 21.300000000337604,
+          "phase": "scroll",
+          "commandMs": 59.81566699999894,
+          "kind": "within"
+        },
+        {
+          "id": 74,
+          "key": "up",
+          "keyToDomMs": 9.500000000116415,
+          "keyToFrameMs": 10.000000002037268,
+          "followingFrameMs": 25.09999999892898,
+          "phase": "scroll",
+          "commandMs": 60.839209000001574,
+          "kind": "within"
+        },
+        {
+          "id": 75,
+          "key": "up",
+          "keyToDomMs": 23.400000005494803,
+          "keyToFrameMs": 32.100000003993046,
+          "followingFrameMs": 55.80000000190921,
+          "phase": "scroll",
+          "commandMs": 59.697792000002664,
+          "kind": "scroll"
+        },
+        {
+          "id": 76,
+          "key": "up",
+          "keyToDomMs": 25.3999999986263,
+          "keyToFrameMs": 28.800000000046566,
+          "followingFrameMs": 59.09999999857973,
+          "phase": "scroll",
+          "commandMs": 60.27483299999949,
+          "kind": "scroll"
+        },
+        {
+          "id": 77,
+          "key": "up",
+          "keyToDomMs": 25.200000003678724,
+          "keyToFrameMs": 26.300000004994217,
+          "followingFrameMs": 54.70000000059372,
+          "phase": "scroll",
+          "commandMs": 59.95141700000022,
+          "kind": "scroll"
+        },
+        {
+          "id": 78,
+          "key": "up",
+          "keyToDomMs": 20.49999999871943,
+          "keyToFrameMs": 20.700000000942964,
+          "followingFrameMs": 56.399999994027894,
+          "phase": "scroll",
+          "commandMs": 62.61999999999898,
+          "kind": "scroll"
+        },
+        {
+          "id": 79,
+          "key": "up",
+          "keyToDomMs": 22.899999996297993,
+          "keyToFrameMs": 29.59999999438878,
+          "followingFrameMs": 56.80000000575092,
+          "phase": "scroll",
+          "commandMs": 60.022791999999754,
+          "kind": "scroll"
+        },
+        {
+          "id": 80,
+          "key": "up",
+          "keyToDomMs": 25.00000000145519,
+          "keyToFrameMs": 25.500000003376044,
+          "followingFrameMs": 51.69999999634456,
+          "phase": "scroll",
+          "commandMs": 60.71770800000013,
+          "kind": "scroll"
+        },
+        {
+          "id": 81,
+          "key": "up",
+          "keyToDomMs": 23.600000000442378,
+          "keyToFrameMs": 24.40000000206055,
+          "followingFrameMs": 55.899999999383,
+          "phase": "scroll",
+          "commandMs": 60.659959000000526,
+          "kind": "scroll"
+        },
+        {
+          "id": 82,
+          "key": "up",
+          "keyToDomMs": 21.300000000337604,
+          "keyToFrameMs": 21.999999997206032,
+          "followingFrameMs": 49.399999996239785,
+          "phase": "scroll",
+          "commandMs": 59.246500000001106,
+          "kind": "scroll"
+        },
+        {
+          "id": 83,
+          "key": "up",
+          "keyToDomMs": 23.300000000745058,
+          "keyToFrameMs": 29.399999999441206,
+          "followingFrameMs": 56.300000003830064,
+          "phase": "scroll",
+          "commandMs": 59.43662499999846,
+          "kind": "scroll"
+        },
+        {
+          "id": 84,
+          "key": "up",
+          "keyToDomMs": 24.70000000175787,
+          "keyToFrameMs": 25.600000000849832,
+          "followingFrameMs": 54.90000000281725,
+          "phase": "scroll",
+          "commandMs": 59.878709000000526,
+          "kind": "scroll"
+        },
+        {
+          "id": 85,
+          "key": "up",
+          "keyToDomMs": 33.59999999520369,
+          "keyToFrameMs": 40.600000000267755,
+          "followingFrameMs": 63.899999993736856,
+          "phase": "scroll",
+          "commandMs": 63.39837500000067,
+          "kind": "scroll"
+        },
+        {
+          "id": 86,
+          "key": "up",
+          "keyToDomMs": 41.69999999430729,
+          "keyToFrameMs": 42.399999998451676,
+          "followingFrameMs": 69.5999999952619,
+          "phase": "scroll",
+          "commandMs": 61.30054100000052,
+          "kind": "scroll"
+        },
+        {
+          "id": 87,
+          "key": "up",
+          "keyToDomMs": 33.300000002782326,
+          "keyToFrameMs": 42.60000000067521,
+          "followingFrameMs": 69.20000000536675,
+          "phase": "scroll",
+          "commandMs": 65.36941599999773,
+          "kind": "scroll"
+        },
+        {
+          "id": 88,
+          "key": "up",
+          "keyToDomMs": 31.200000004901085,
+          "keyToFrameMs": 32.100000003993046,
+          "followingFrameMs": 65.60000000172295,
+          "phase": "scroll",
+          "commandMs": 60.029333000002225,
+          "kind": "scroll"
+        },
+        {
+          "id": 89,
+          "key": "up",
+          "keyToDomMs": 36.00000000005821,
+          "keyToFrameMs": 39.69999999389984,
+          "followingFrameMs": 63.40000000636792,
+          "phase": "scroll",
+          "commandMs": 60.32266600000003,
+          "kind": "scroll"
+        },
+        {
+          "id": 90,
+          "key": "up",
+          "keyToDomMs": 27.900000000954606,
+          "keyToFrameMs": 28.40000000287546,
+          "followingFrameMs": 68.20000000152504,
+          "phase": "scroll",
+          "commandMs": 59.82483299999876,
+          "kind": "scroll"
+        },
+        {
+          "id": 91,
+          "key": "up",
+          "keyToDomMs": 28.200000000651926,
+          "keyToFrameMs": 28.800000000046566,
+          "followingFrameMs": 56.70000000100117,
+          "phase": "scroll",
+          "commandMs": 59.806916999998066,
+          "kind": "scroll"
+        },
+        {
+          "id": 92,
+          "key": "up",
+          "keyToDomMs": 29.0000000022701,
+          "keyToFrameMs": 29.90000000136206,
+          "followingFrameMs": 65.60000000172295,
+          "phase": "scroll",
+          "commandMs": 59.940042000001995,
+          "kind": "scroll"
+        }
+      ]
+    },
+    "summary": {
+      "before": {
+        "idleFrameGapMs": {
+          "n": 120,
+          "median": 16.4,
+          "p95": 23.6,
+          "max": 26.0
+        },
+        "within": {
+          "keyToDomMs": {
+            "n": 36,
+            "median": 28.95,
+            "p95": 33.8,
+            "max": 40.2
+          },
+          "keyToFrameMs": {
+            "n": 36,
+            "median": 30.0,
+            "p95": 36.9,
+            "max": 40.7
+          },
+          "followingFrameMs": {
+            "n": 36,
+            "median": 60.4,
+            "p95": 68.4,
+            "max": 81.1
+          }
+        },
+        "scroll": {
+          "keyToDomMs": {
+            "n": 36,
+            "median": 29.05,
+            "p95": 37.0,
+            "max": 38.3
+          },
+          "keyToFrameMs": {
+            "n": 36,
+            "median": 32.15,
+            "p95": 38.2,
+            "max": 39.6
+          },
+          "followingFrameMs": {
+            "n": 36,
+            "median": 73.7,
+            "p95": 97.8,
+            "max": 120.7
+          }
+        }
+      },
+      "after": {
+        "idleFrameGapMs": {
+          "n": 120,
+          "median": 16.2,
+          "p95": 23.6,
+          "max": 29.8
+        },
+        "within": {
+          "keyToDomMs": {
+            "n": 36,
+            "median": 9.95,
+            "p95": 16.1,
+            "max": 19.4
+          },
+          "keyToFrameMs": {
+            "n": 36,
+            "median": 12.05,
+            "p95": 23.8,
+            "max": 34.4
+          },
+          "followingFrameMs": {
+            "n": 36,
+            "median": 22.4,
+            "p95": 29.2,
+            "max": 35.3
+          }
+        },
+        "scroll": {
+          "keyToDomMs": {
+            "n": 36,
+            "median": 27.95,
+            "p95": 40.0,
+            "max": 41.7
+          },
+          "keyToFrameMs": {
+            "n": 36,
+            "median": 31.95,
+            "p95": 42.6,
+            "max": 43.8
+          },
+          "followingFrameMs": {
+            "n": 36,
+            "median": 71.5,
+            "p95": 105.5,
+            "max": 152.0
+          }
+        }
+      }
+    }
+  },
+  "dashboard": {
+    "baseline": {
+      "browser": "159.0.8154.59",
+      "device": "Mac, Chrome, local network to LG CX",
+      "method": "Ten fresh Chrome contexts, each with a cold navigation followed by a second navigation with its cache retained. Live controls is the first animation-frame callback with the Control tab selected and TV state populated.",
+      "rows": [
+        {
+          "round": 1,
+          "cache": "cold",
+          "ttfb": 11,
+          "documentReceived": 85.20000000298023,
+          "domReady": 123.5,
+          "fcp": 60,
+          "live": 156.20000000298023,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 107.40000000596046,
+          "statsEnd": 144.5,
+          "state": "On"
+        },
+        {
+          "round": 1,
+          "cache": "cached",
+          "ttfb": 8.199999988079071,
+          "documentReceived": 11.199999988079071,
+          "domReady": 48.79999999701977,
+          "fcp": 40,
+          "live": 138.69999998807907,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 46.3999999910593,
+          "statsEnd": 131.79999999701977,
+          "state": "On"
+        },
+        {
+          "round": 2,
+          "cache": "cold",
+          "ttfb": 11.200000002980232,
+          "documentReceived": 82.40000000596046,
+          "domReady": 120.20000000298023,
+          "fcp": 56,
+          "live": 142.20000000298023,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 104.59999999403954,
+          "statsEnd": 123.79999999701977,
+          "state": "On"
+        },
+        {
+          "round": 2,
+          "cache": "cached",
+          "ttfb": 6.5,
+          "documentReceived": 10.799999997019768,
+          "domReady": 50.79999999701977,
+          "fcp": 56,
+          "live": 106.70000000298023,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 48.70000000298023,
+          "statsEnd": 100.5,
+          "state": "On"
+        },
+        {
+          "round": 3,
+          "cache": "cold",
+          "ttfb": 10.5,
+          "documentReceived": 78.5,
+          "domReady": 115.5,
+          "fcp": 56,
+          "live": 145.29999999701977,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 100.20000000298023,
+          "statsEnd": 134.29999999701977,
+          "state": "On"
+        },
+        {
+          "round": 3,
+          "cache": "cached",
+          "ttfb": 11,
+          "documentReceived": 14.799999997019768,
+          "domReady": 60,
+          "fcp": 72,
+          "live": 118.5,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 57.599999994039536,
+          "statsEnd": 104.59999999403954,
+          "state": "On"
+        },
+        {
+          "round": 4,
+          "cache": "cold",
+          "ttfb": 12.5,
+          "documentReceived": 101.1000000089407,
+          "domReady": 140.79999999701977,
+          "fcp": 56,
+          "live": 174.40000000596046,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 125.20000000298023,
+          "statsEnd": 162.20000000298023,
+          "state": "On"
+        },
+        {
+          "round": 4,
+          "cache": "cached",
+          "ttfb": 7.100000008940697,
+          "documentReceived": 10.600000008940697,
+          "domReady": 54.70000000298023,
+          "fcp": 72,
+          "live": 134.79999999701977,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 52.1000000089407,
+          "statsEnd": 121,
+          "state": "On"
+        },
+        {
+          "round": 5,
+          "cache": "cold",
+          "ttfb": 11.200000002980232,
+          "documentReceived": 93.70000000298023,
+          "domReady": 131.90000000596046,
+          "fcp": 56,
+          "live": 195.20000000298023,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 116.29999999701977,
+          "statsEnd": 183.90000000596046,
+          "state": "On"
+        },
+        {
+          "round": 5,
+          "cache": "cached",
+          "ttfb": 5.9000000059604645,
+          "documentReceived": 9.5,
+          "domReady": 54.70000000298023,
+          "fcp": 72,
+          "live": 86,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 52.20000000298023,
+          "statsEnd": 77.6000000089407,
+          "state": "On"
+        },
+        {
+          "round": 6,
+          "cache": "cold",
+          "ttfb": 10.400000005960464,
+          "documentReceived": 75.79999999701977,
+          "domReady": 102.5,
+          "fcp": 56,
+          "live": 165.5,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 97.79999999701977,
+          "statsEnd": 154.29999999701977,
+          "state": "On"
+        },
+        {
+          "round": 6,
+          "cache": "cached",
+          "ttfb": 6.799999997019768,
+          "documentReceived": 10.299999997019768,
+          "domReady": 53.099999994039536,
+          "fcp": 72,
+          "live": 103.59999999403954,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 50.599999994039536,
+          "statsEnd": 92.69999998807907,
+          "state": "On"
+        },
+        {
+          "round": 7,
+          "cache": "cold",
+          "ttfb": 13.799999997019768,
+          "documentReceived": 84.59999999403954,
+          "domReady": 122.8999999910593,
+          "fcp": 60,
+          "live": 144.8999999910593,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 107.09999999403954,
+          "statsEnd": 126.70000000298023,
+          "state": "On"
+        },
+        {
+          "round": 7,
+          "cache": "cached",
+          "ttfb": 6.700000002980232,
+          "documentReceived": 10.400000005960464,
+          "domReady": 53.599999994039536,
+          "fcp": 72,
+          "live": 103.59999999403954,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 51.099999994039536,
+          "statsEnd": 86.59999999403954,
+          "state": "On"
+        },
+        {
+          "round": 8,
+          "cache": "cold",
+          "ttfb": 10.099999994039536,
+          "documentReceived": 83.20000000298023,
+          "domReady": 121,
+          "fcp": 60,
+          "live": 145.70000000298023,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 105.5,
+          "statsEnd": 134,
+          "state": "On"
+        },
+        {
+          "round": 8,
+          "cache": "cached",
+          "ttfb": 6.700000002980232,
+          "documentReceived": 10.5,
+          "domReady": 53.900000005960464,
+          "fcp": 72,
+          "live": 73.20000000298023,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 51.400000005960464,
+          "statsEnd": 67.79999999701977,
+          "state": "On"
+        },
+        {
+          "round": 9,
+          "cache": "cold",
+          "ttfb": 15.5,
+          "documentReceived": 103.70000000298023,
+          "domReady": 140.29999999701977,
+          "fcp": 56,
+          "live": 260.8999999910593,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 137.8999999910593,
+          "statsEnd": 248.8999999910593,
+          "state": "On"
+        },
+        {
+          "round": 9,
+          "cache": "cached",
+          "ttfb": 8,
+          "documentReceived": 11.200000002980232,
+          "domReady": 54.5,
+          "fcp": 56,
+          "live": 86.1000000089407,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 52.20000000298023,
+          "statsEnd": 75.6000000089407,
+          "state": "On"
+        },
+        {
+          "round": 10,
+          "cache": "cold",
+          "ttfb": 18.899999991059303,
+          "documentReceived": 92.29999999701977,
+          "domReady": 130.09999999403954,
+          "fcp": 56,
+          "live": 153.5,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 114.29999999701977,
+          "statsEnd": 134.59999999403954,
+          "state": "On"
+        },
+        {
+          "round": 10,
+          "cache": "cached",
+          "ttfb": 6.5,
+          "documentReceived": 10.099999994039536,
+          "domReady": 53.70000000298023,
+          "fcp": 72,
+          "live": 134.59999999403954,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 51.099999994039536,
+          "statsEnd": 123.5,
+          "state": "On"
+        }
+      ]
+    },
+    "before-recheck": {
+      "browser": "159.0.8154.59",
+      "device": "Mac, Chrome, local network to LG CX",
+      "method": "Ten fresh Chrome contexts, each with a cold navigation followed by a second navigation with its cache retained. Live controls is the first animation-frame callback with the Control tab selected and TV state populated.",
+      "rows": [
+        {
+          "round": 1,
+          "cache": "cold",
+          "ttfb": 10.900000005960464,
+          "documentReceived": 69.40000000596046,
+          "domReady": 94.20000000298023,
+          "fcp": 68,
+          "live": 135.1000000089407,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 90.79999999701977,
+          "statsEnd": 118.20000000298023,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 1,
+          "cache": "cached",
+          "ttfb": 7.200000002980232,
+          "documentReceived": 10.5,
+          "domReady": 57.30000001192093,
+          "fcp": 76,
+          "live": 86.40000000596046,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 54.30000001192093,
+          "statsEnd": 75.90000000596046,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 2,
+          "cache": "cold",
+          "ttfb": 15.200000002980232,
+          "documentReceived": 83.5,
+          "domReady": 110.79999999701977,
+          "fcp": 72,
+          "live": 169.5,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 105.79999999701977,
+          "statsEnd": 155.20000000298023,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 2,
+          "cache": "cached",
+          "ttfb": 6.9000000059604645,
+          "documentReceived": 10.300000011920929,
+          "domReady": 54.20000000298023,
+          "fcp": 72,
+          "live": 103.6000000089407,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 51.6000000089407,
+          "statsEnd": 91.5,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 3,
+          "cache": "cold",
+          "ttfb": 10.200000002980232,
+          "documentReceived": 92.5,
+          "domReady": 130.8999999910593,
+          "fcp": 60,
+          "live": 189.29999999701977,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 114.8999999910593,
+          "statsEnd": 173.20000000298023,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 3,
+          "cache": "cached",
+          "ttfb": 5.5999999940395355,
+          "documentReceived": 9.200000002980232,
+          "domReady": 57.79999999701977,
+          "fcp": 56,
+          "live": 104.40000000596046,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 55.400000005960464,
+          "statsEnd": 88.29999999701977,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 4,
+          "cache": "cold",
+          "ttfb": 10.200000002980232,
+          "documentReceived": 62.400000005960464,
+          "domReady": 87.6000000089407,
+          "fcp": 56,
+          "live": 151.20000000298023,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 83.90000000596046,
+          "statsEnd": 137.79999999701977,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 4,
+          "cache": "cached",
+          "ttfb": 9.700000002980232,
+          "documentReceived": 13.299999997019768,
+          "domReady": 57,
+          "fcp": 72,
+          "live": 85.59999999403954,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 54.599999994039536,
+          "statsEnd": 71,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 5,
+          "cache": "cold",
+          "ttfb": 16.399999991059303,
+          "documentReceived": 104.8999999910593,
+          "domReady": 143.3999999910593,
+          "fcp": 56,
+          "live": 239.8999999910593,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 127.59999999403954,
+          "statsEnd": 226.59999999403954,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 5,
+          "cache": "cached",
+          "ttfb": 5.799999997019768,
+          "documentReceived": 9.299999997019768,
+          "domReady": 51.5,
+          "fcp": 72,
+          "live": 85.70000000298023,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 49.1000000089407,
+          "statsEnd": 73,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 6,
+          "cache": "cold",
+          "ttfb": 11.299999997019768,
+          "documentReceived": 76.20000000298023,
+          "domReady": 102,
+          "fcp": 56,
+          "live": 149.20000000298023,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 97.40000000596046,
+          "statsEnd": 138.70000000298023,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 6,
+          "cache": "cached",
+          "ttfb": 6.899999991059303,
+          "documentReceived": 10.699999988079071,
+          "domReady": 54,
+          "fcp": 72,
+          "live": 120.19999998807907,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 51.3999999910593,
+          "statsEnd": 114.19999998807907,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 7,
+          "cache": "cold",
+          "ttfb": 10.300000011920929,
+          "documentReceived": 72.5,
+          "domReady": 97.90000000596046,
+          "fcp": 60,
+          "live": 149.5,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 95.6000000089407,
+          "statsEnd": 138.6000000089407,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 7,
+          "cache": "cached",
+          "ttfb": 6.9000000059604645,
+          "documentReceived": 10.299999997019768,
+          "domReady": 57,
+          "fcp": 56,
+          "live": 89.90000000596046,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 54.599999994039536,
+          "statsEnd": 83.90000000596046,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 8,
+          "cache": "cold",
+          "ttfb": 9.200000002980232,
+          "documentReceived": 68.29999999701977,
+          "domReady": 94.29999999701977,
+          "fcp": 56,
+          "live": 130.3999999910593,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 89.70000000298023,
+          "statsEnd": 119.3999999910593,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 8,
+          "cache": "cached",
+          "ttfb": 7.100000008940697,
+          "documentReceived": 11,
+          "domReady": 55.70000000298023,
+          "fcp": 72,
+          "live": 118.1000000089407,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 53.29999999701977,
+          "statsEnd": 112.1000000089407,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 9,
+          "cache": "cold",
+          "ttfb": 10.700000002980232,
+          "documentReceived": 81.5,
+          "domReady": 119.29999999701977,
+          "fcp": 56,
+          "live": 141.59999999403954,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 104,
+          "statsEnd": 123.79999999701977,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 9,
+          "cache": "cached",
+          "ttfb": 6.700000002980232,
+          "documentReceived": 10.200000002980232,
+          "domReady": 54.1000000089407,
+          "fcp": 72,
+          "live": 136.70000000298023,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 51.6000000089407,
+          "statsEnd": 129.80000001192093,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 10,
+          "cache": "cold",
+          "ttfb": 10.900000005960464,
+          "documentReceived": 72.70000000298023,
+          "domReady": 111.09999999403954,
+          "fcp": 60,
+          "live": 140.09999999403954,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 392342,
+          "statsStart": 95,
+          "statsEnd": 123.29999999701977,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 10,
+          "cache": "cached",
+          "ttfb": 6.699999988079071,
+          "documentReceived": 10.299999997019768,
+          "domReady": 54.099999994039536,
+          "fcp": 72,
+          "live": 102.69999998807907,
+          "decodedBytes": 1564101,
+          "encodedBytes": 392042,
+          "transferredBytes": 300,
+          "statsStart": 51.5,
+          "statsEnd": 92.3999999910593,
+          "state": "Screen Saver"
+        }
+      ]
+    },
+    "after": {
+      "browser": "159.0.8154.59",
+      "device": "Mac, Chrome, local network to LG CX",
+      "method": "Ten fresh Chrome contexts, each with a cold navigation followed by a second navigation with its cache retained. Live controls is the first animation-frame callback with the Control tab selected and TV state populated.",
+      "rows": [
+        {
+          "round": 1,
+          "cache": "cold",
+          "ttfb": 12.200000002980232,
+          "documentReceived": 41.900000005960464,
+          "domReady": 83,
+          "fcp": 52,
+          "live": 119.29999999701977,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 189455,
+          "statsStart": 80.6000000089407,
+          "statsEnd": 89.6000000089407,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 1,
+          "cache": "cached",
+          "ttfb": 8.400000005960464,
+          "documentReceived": 10.5,
+          "domReady": 52.70000000298023,
+          "fcp": 72,
+          "live": 70.1000000089407,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 300,
+          "statsStart": 49.6000000089407,
+          "statsEnd": 60,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 2,
+          "cache": "cold",
+          "ttfb": 15.700000002980232,
+          "documentReceived": 59.5,
+          "domReady": 95,
+          "fcp": 76,
+          "live": 154.20000000298023,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 189455,
+          "statsStart": 92.70000000298023,
+          "statsEnd": 138.20000000298023,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 2,
+          "cache": "cached",
+          "ttfb": 11.399999991059303,
+          "documentReceived": 13.5,
+          "domReady": 55,
+          "fcp": 72,
+          "live": 72.79999999701977,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 300,
+          "statsStart": 52.099999994039536,
+          "statsEnd": 63.70000000298023,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 3,
+          "cache": "cold",
+          "ttfb": 16,
+          "documentReceived": 50,
+          "domReady": 78.8999999910593,
+          "fcp": 68,
+          "live": 136.29999999701977,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 189455,
+          "statsStart": 76.5,
+          "statsEnd": 126.09999999403954,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 3,
+          "cache": "cached",
+          "ttfb": 8.299999997019768,
+          "documentReceived": 10.5,
+          "domReady": 52.29999999701977,
+          "fcp": 72,
+          "live": 70.3999999910593,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 300,
+          "statsStart": 49.5,
+          "statsEnd": 59.599999994039536,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 4,
+          "cache": "cold",
+          "ttfb": 11.899999991059303,
+          "documentReceived": 43.8999999910593,
+          "domReady": 69.59999999403954,
+          "fcp": 56,
+          "live": 145.5,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 189455,
+          "statsStart": 67,
+          "statsEnd": 136.09999999403954,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 4,
+          "cache": "cached",
+          "ttfb": 7.200000002980232,
+          "documentReceived": 9.400000005960464,
+          "domReady": 51.70000000298023,
+          "fcp": 72,
+          "live": 69.90000000596046,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 300,
+          "statsStart": 49,
+          "statsEnd": 58.6000000089407,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 5,
+          "cache": "cold",
+          "ttfb": 9.299999997019768,
+          "documentReceived": 41.5,
+          "domReady": 67.59999999403954,
+          "fcp": 56,
+          "live": 88.5,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 189455,
+          "statsStart": 65,
+          "statsEnd": 78.09999999403954,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 5,
+          "cache": "cached",
+          "ttfb": 6.600000008940697,
+          "documentReceived": 8.5,
+          "domReady": 43.1000000089407,
+          "fcp": 40,
+          "live": 60.1000000089407,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 300,
+          "statsStart": 40.80000001192093,
+          "statsEnd": 51.400000005960464,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 6,
+          "cache": "cold",
+          "ttfb": 10.600000008940697,
+          "documentReceived": 43.6000000089407,
+          "domReady": 69.1000000089407,
+          "fcp": 56,
+          "live": 133.90000000596046,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 189455,
+          "statsStart": 66.70000000298023,
+          "statsEnd": 107.40000000596046,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 6,
+          "cache": "cached",
+          "ttfb": 7.200000002980232,
+          "documentReceived": 9.299999997019768,
+          "domReady": 49,
+          "fcp": 56,
+          "live": 70.29999999701977,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 300,
+          "statsStart": 46.29999999701977,
+          "statsEnd": 55.20000000298023,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 7,
+          "cache": "cold",
+          "ttfb": 14.599999994039536,
+          "documentReceived": 46,
+          "domReady": 68.8999999910593,
+          "fcp": 56,
+          "live": 91.29999999701977,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 189455,
+          "statsStart": 66.3999999910593,
+          "statsEnd": 80.69999998807907,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 7,
+          "cache": "cached",
+          "ttfb": 7.0999999940395355,
+          "documentReceived": 9,
+          "domReady": 48.099999994039536,
+          "fcp": 60,
+          "live": 61.400000005960464,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 300,
+          "statsStart": 45.20000000298023,
+          "statsEnd": 55.599999994039536,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 8,
+          "cache": "cold",
+          "ttfb": 11.799999997019768,
+          "documentReceived": 56.099999994039536,
+          "domReady": 72.20000000298023,
+          "fcp": 56,
+          "live": 178.59999999403954,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 189455,
+          "statsStart": 69.70000000298023,
+          "statsEnd": 167.3999999910593,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 8,
+          "cache": "cached",
+          "ttfb": 6.899999991059303,
+          "documentReceived": 8.799999997019768,
+          "domReady": 48.599999994039536,
+          "fcp": 56,
+          "live": 70.09999999403954,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 300,
+          "statsStart": 45.8999999910593,
+          "statsEnd": 55.5,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 9,
+          "cache": "cold",
+          "ttfb": 12.200000002980232,
+          "documentReceived": 49.5,
+          "domReady": 71.09999999403954,
+          "fcp": 60,
+          "live": 93.09999999403954,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 189455,
+          "statsStart": 68.70000000298023,
+          "statsEnd": 82.70000000298023,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 9,
+          "cache": "cached",
+          "ttfb": 6.5,
+          "documentReceived": 8.400000005960464,
+          "domReady": 48.79999999701977,
+          "fcp": 56,
+          "live": 70.5,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 300,
+          "statsStart": 46,
+          "statsEnd": 55.400000005960464,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 10,
+          "cache": "cold",
+          "ttfb": 12,
+          "documentReceived": 42.900000005960464,
+          "domReady": 68.20000000298023,
+          "fcp": 56,
+          "live": 123.5,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 189455,
+          "statsStart": 65.80000001192093,
+          "statsEnd": 96.80000001192093,
+          "state": "Screen Saver"
+        },
+        {
+          "round": 10,
+          "cache": "cached",
+          "ttfb": 7.399999991059303,
+          "documentReceived": 9.700000002980232,
+          "domReady": 72.20000000298023,
+          "fcp": 56,
+          "live": 89,
+          "decodedBytes": 790368,
+          "encodedBytes": 189155,
+          "transferredBytes": 300,
+          "statsStart": 69.59999999403954,
+          "statsEnd": 79.79999999701977,
+          "state": "Screen Saver"
+        }
+      ]
+    }
+  },
+  "audio": {
+    "before_initial": {
+      "measurements": [
+        {
+          "state": "Active Standby",
+          "tab": 31,
+          "readings": 2137,
+          "settings": 2137,
+          "btResponse": 2149,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=c767ce9e699729e32e0804789cb1ce460c067158",
+              "start": 0,
+              "time": 22
+            },
+            {
+              "path": "/api/audio?with=settings",
+              "start": 24,
+              "time": 2098
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 2137,
+              "time": 9
+            }
+          ]
+        },
+        {
+          "state": "Active Standby",
+          "tab": 26,
+          "readings": 2145,
+          "settings": 2145,
+          "btResponse": 2159,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=c767ce9e699729e32e0804789cb1ce460c067158",
+              "start": 0,
+              "time": 17
+            },
+            {
+              "path": "/api/audio?with=settings",
+              "start": 19,
+              "time": 2111
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 2144,
+              "time": 8
+            }
+          ]
+        },
+        {
+          "state": "Active Standby",
+          "tab": 36,
+          "readings": 2143,
+          "settings": 2143,
+          "btResponse": 2153,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=c767ce9e699729e32e0804789cb1ce460c067158",
+              "start": 0,
+              "time": 20
+            },
+            {
+              "path": "/api/audio?with=settings",
+              "start": 22,
+              "time": 2105
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 2142,
+              "time": 7
+            }
+          ]
+        },
+        {
+          "state": "Active Standby",
+          "tab": 18,
+          "readings": 2157,
+          "settings": 2157,
+          "btResponse": 2168,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=c767ce9e699729e32e0804789cb1ce460c067158",
+              "start": 0,
+              "time": 9
+            },
+            {
+              "path": "/api/audio?with=settings",
+              "start": 11,
+              "time": 2131
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 2157,
+              "time": 8
+            }
+          ]
+        },
+        {
+          "state": "Active Standby",
+          "tab": 31,
+          "readings": 2104,
+          "settings": 2104,
+          "btResponse": 2114,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=c767ce9e699729e32e0804789cb1ce460c067158",
+              "start": 0,
+              "time": 15
+            },
+            {
+              "path": "/api/audio?with=settings",
+              "start": 18,
+              "time": 2072
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 2104,
+              "time": 7
+            }
+          ]
+        }
+      ]
+    },
+    "before_same_state": {
+      "clientScript": "original Audio script replayed against the same TV",
+      "measurements": [
+        {
+          "state": "Standby",
+          "tab": 17,
+          "readings": 2068,
+          "settings": 2068,
+          "preferred": 2068,
+          "bluetooth": 2084,
+          "btResponse": 2084,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 1,
+              "time": 3
+            },
+            {
+              "path": "/api/audio?with=settings",
+              "start": 6,
+              "time": 2058
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 2068,
+              "time": 8
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 14,
+          "readings": 2131,
+          "settings": 2131,
+          "preferred": 2131,
+          "bluetooth": 2148,
+          "btResponse": 2148,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 1
+            },
+            {
+              "path": "/api/audio?with=settings",
+              "start": 3,
+              "time": 2111
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 2119,
+              "time": 26
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 188,
+          "readings": 2238,
+          "settings": 2238,
+          "bluetooth": 2238,
+          "preferred": 2238,
+          "btResponse": 2238,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 175
+            },
+            {
+              "path": "/api/audio?with=settings",
+              "start": 179,
+              "time": 2043
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 2226,
+              "time": 9
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 12,
+          "readings": 2096,
+          "settings": 2096,
+          "preferred": 2096,
+          "bluetooth": 2113,
+          "btResponse": 2113,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 1,
+              "time": 2
+            },
+            {
+              "path": "/api/audio?with=settings",
+              "start": 5,
+              "time": 2083
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 2093,
+              "time": 8
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 12,
+          "readings": 2112,
+          "settings": 2112,
+          "preferred": 2112,
+          "bluetooth": 2129,
+          "btResponse": 2129,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 1,
+              "time": 4
+            },
+            {
+              "path": "/api/audio?with=settings",
+              "start": 6,
+              "time": 2094
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 2106,
+              "time": 7
+            }
+          ]
+        }
+      ]
+    },
+    "after_first": {
+      "measurements": [
+        {
+          "state": "Standby",
+          "tab": 30,
+          "settings": 47,
+          "bluetooth": 64,
+          "readings": 2364,
+          "btResponse": 2364,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 24
+            },
+            {
+              "path": "/api/audio?with=settings-only",
+              "start": 26,
+              "time": 13
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 27,
+              "time": 22
+            },
+            {
+              "path": "/api/audio",
+              "start": 49,
+              "time": 2306
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 31,
+          "settings": 31,
+          "bluetooth": 31,
+          "readings": 2282,
+          "btResponse": 2282,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 13
+            },
+            {
+              "path": "/api/audio?with=settings-only",
+              "start": 16,
+              "time": 12
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 16,
+              "time": 12
+            },
+            {
+              "path": "/api/audio",
+              "start": 31,
+              "time": 2243
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 24,
+          "settings": 40,
+          "bluetooth": 40,
+          "readings": 2190,
+          "btResponse": 2190,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 11
+            },
+            {
+              "path": "/api/audio?with=settings-only",
+              "start": 13,
+              "time": 16
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 13,
+              "time": 15
+            },
+            {
+              "path": "/api/audio",
+              "start": 32,
+              "time": 2144
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 23,
+          "bluetooth": 40,
+          "settings": 72,
+          "readings": 2123,
+          "btResponse": 2123,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 19
+            },
+            {
+              "path": "/api/audio?with=settings-only",
+              "start": 21,
+              "time": 48
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 21,
+              "time": 10
+            },
+            {
+              "path": "/api/audio",
+              "start": 72,
+              "time": 2042
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 14,
+          "settings": 31,
+          "bluetooth": 48,
+          "readings": 2115,
+          "btResponse": 2115,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 11
+            },
+            {
+              "path": "/api/audio?with=settings-only",
+              "start": 14,
+              "time": 12
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 14,
+              "time": 28
+            },
+            {
+              "path": "/api/audio",
+              "start": 42,
+              "time": 2066
+            }
+          ]
+        }
+      ]
+    },
+    "after_same_state": {
+      "clientScript": "installed Audio script",
+      "measurements": [
+        {
+          "state": "Standby",
+          "tab": 25,
+          "settings": 42,
+          "bluetooth": 42,
+          "preferred": 42,
+          "readings": 2108,
+          "btResponse": 2108,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 1,
+              "time": 9
+            },
+            {
+              "path": "/api/audio?with=settings-only",
+              "start": 12,
+              "time": 26
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 12,
+              "time": 23
+            },
+            {
+              "path": "/api/audio",
+              "start": 40,
+              "time": 2064
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 11,
+          "settings": 27,
+          "bluetooth": 27,
+          "preferred": 27,
+          "readings": 2076,
+          "btResponse": 2076,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 8
+            },
+            {
+              "path": "/api/audio?with=settings-only",
+              "start": 10,
+              "time": 13
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 11,
+              "time": 10
+            },
+            {
+              "path": "/api/audio",
+              "start": 27,
+              "time": 2048
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 26,
+          "settings": 40,
+          "bluetooth": 40,
+          "preferred": 40,
+          "readings": 2140,
+          "btResponse": 2140,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 15
+            },
+            {
+              "path": "/api/audio?with=settings-only",
+              "start": 18,
+              "time": 15
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 18,
+              "time": 13
+            },
+            {
+              "path": "/api/audio",
+              "start": 36,
+              "time": 2090
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 24,
+          "bluetooth": 41,
+          "settings": 157,
+          "preferred": 157,
+          "readings": 2207,
+          "btResponse": 2207,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 13
+            },
+            {
+              "path": "/api/audio?with=settings-only",
+              "start": 15,
+              "time": 137
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 15,
+              "time": 10
+            },
+            {
+              "path": "/api/audio",
+              "start": 155,
+              "time": 2043
+            }
+          ]
+        },
+        {
+          "state": "Standby",
+          "tab": 39,
+          "settings": 56,
+          "bluetooth": 56,
+          "preferred": 56,
+          "readings": 2105,
+          "btResponse": 2105,
+          "requests": [
+            {
+              "path": "/assets/ui/audio.js?v=4e76b7511e21968cbb8a1f31713d96cfae2a52a6",
+              "start": 0,
+              "time": 28
+            },
+            {
+              "path": "/api/audio?with=settings-only",
+              "start": 30,
+              "time": 10
+            },
+            {
+              "path": "/api/audio/bluetooth",
+              "start": 30,
+              "time": 11
+            },
+            {
+              "path": "/api/audio",
+              "start": 45,
+              "time": 2057
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
