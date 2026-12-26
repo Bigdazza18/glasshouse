@@ -494,3 +494,36 @@ Glasshouse's configuration. The Audio tab uses the soundbar's local UPnP
 interface to read its TV audio format and to change Night Sound, Speech
 Enhancement or Loudness on request. While **Show the sound system's volume** is on
 and the TV keeps no CEC log, its volume and mute are read after each volume key. **Remove** clears the saved pairing.
+
+## CX fullscreen transition
+
+The optional files in `scripts/cx-transition` run independently of the server.
+No Glasshouse installer, backup or updater manages them. The tool accepts only
+OLED55CX6LA, O20_DVB_EU, firmware 04.64.00, webOS 5.6.2. It checks the original
+settings at both paths, the compositor executable and both QML files.
+It skips activation on a mismatch. A bind mount from RAM changes the fullscreen
+transition for all apps. A reload asks the running compositor to read it again.
+
+Only try this with working SSH access and a boot recovery plan. A compositor
+failure can interrupt the picture or input. The startup checks cover the first
+nine seconds after reload. A later failure needs manual recovery.
+
+1. On an idle TV with webOSbrew, check that `/var/lib/webosbrew/gh-wipe`,
+   `/var/lib/webosbrew/init.d/75-gh-wipe` and the unit name `gh-wipe.service`
+   are unused. Stop if any already exists.
+2. As root create `/var/lib/webosbrew/gh-wipe` with mode 755. Copy `control`
+   (755) and `gh-wipe.service` (644) there, owned by root. Run the supplied
+   `75-gh-wipe` from a temporary directory on the TV. After startup check
+   `systemctl status gh-wipe.service` for active (exited). Check Home, app
+   switching and HDMI. Stop the unit and check that both settings paths are
+   back to stock before enabling it at boot.
+3. For persistence copy `75-gh-wipe` into `/var/lib/webosbrew/init.d/` as
+   root with mode 755. It queues the service without holding up other hooks.
+   Activation waits for 35 seconds of uptime and a responsive compositor.
+   A failed start creates a disabled marker. Investigate before removing it.
+4. To roll back, create `/var/lib/webosbrew/gh-wipe/disabled`, remove the
+   installed boot hook and run `systemctl stop gh-wipe.service`. Verify that
+   `/proc/self/mountinfo` has no WebOSCompositor settings mount. If the
+   compositor changed or the stop failed, reboot with the hook removed.
+   After recovery remove the copied control and service files. The runtime
+   unit and RAM mount disappear on reboot.

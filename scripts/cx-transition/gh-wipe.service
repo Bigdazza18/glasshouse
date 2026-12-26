@@ -1,0 +1,11 @@
+[Unit]
+Description=Glasshouse CX fullscreen transition
+After=surface-manager-daemon.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+TimeoutStartSec=110
+TimeoutStopSec=12
+ExecStart=/var/lib/webosbrew/gh-wipe/control start
+ExecStopPost=/var/lib/webosbrew/gh-wipe/control restore

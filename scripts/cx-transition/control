@@ -1,0 +1,90 @@
+#!/bin/sh
+# Run by gh-wipe.service. Only the tested CX compositor can reload this file.
+set -eu
+dir=/var/lib/webosbrew/gh-wipe
+tmp=/run/gh-wipe
+target=/usr/lib/qml/WebOSCompositor/settings.json
+aliaspath=/usr/lib/qt5/qml/WebOSCompositor/settings.json
+unit=surface-manager-daemon.service
+stock=10533ad4d5f1fa2fa65bc4c942beea792f021da96c18a4286507815a122fd971
+
+verify() { echo "$1  $2" | sha256sum -c - >/dev/null; }
+pidoflsm() { systemctl show -p MainPID "$unit" | cut -d= -f2; }
+ready() {
+    [ "$pid" -gt 1 ] && [ "$(pidoflsm)" = "$pid" ] &&
+        [ "$(readlink "/proc/$pid/exe")" = /usr/bin/surface-manager ] &&
+        grep -q '^SigCgt:.*[13579bdf]$' "/proc/$pid/status" &&
+        systemctl is-active --quiet "$unit"
+}
+responds() {
+    luna-send -n 1 -w 2000 luna://com.webos.surfacemanager/getFocusedWindowInfo '{}' </dev/null |
+        grep -q '"returnValue"[[:space:]]*:[[:space:]]*true'
+}
+compatible() {
+    grep -qx 'VERSION_ID="5.6.2"' /etc/os-release || return 1
+    info=$(luna-send -n 1 -w 2000 luna://com.webos.service.tv.systemproperty/getSystemProperties \
+        '{"keys":["modelName","firmwareVersion","boardType","sdkVersion"]}' </dev/null) || return 1
+    node -e '
+        var tv = JSON.parse(process.argv[1]);
+        process.exit(tv.returnValue === true && tv.modelName === "OLED55CX6LA" &&
+            tv.boardType === "O20_DVB_EU" && tv.firmwareVersion === "04.64.00" &&
+            tv.sdkVersion === "5.6.2" ? 0 : 1);
+    ' "$info"
+}
+owned() {
+    [ -f "$tmp/setting" ] && [ -f "$1" ] || return 1
+    expected=$(stat -c %d:%i "$tmp/setting") || return 1
+    actual=$(stat -c %d:%i "$1") || return 1
+    [ -n "$expected" ] && [ "$actual" = "$expected" ]
+}
+case "$1" in
+start)
+    [ ! -e "$dir/disabled" ]
+    for _ in $(seq 1 40); do
+        pid=$(pidoflsm)
+        if [ "$(cut -d. -f1 /proc/uptime)" -ge 35 ] && ready && responds; then break; fi
+        sleep 2
+    done
+    [ "$(cut -d. -f1 /proc/uptime)" -ge 35 ]
+    ready && responds || exit 1
+    compatible
+    verify "$stock" "$target"
+    verify "$stock" "$aliaspath"
+    verify 59f60768500a50f3513a98de8ca0283e0399c1108228c841ee196d0185cba859 /usr/bin/surface-manager
+    verify 7ef53da56e199731e3eaa779e8ea1c4542582778abe085e9553c925f2b1b97cd /usr/lib/qml/WebOSCompositor/StarfishDefaultSettings.qml
+    verify 4dafd9444ebb4e4e1a666b2a71a8e48b02b690de2e08df013bca5dc6ffb1fb78 /usr/lib/qml/WebOSCompositorBase/global/Settings.qml
+    mounts=$(cat /proc/self/mountinfo)
+    case "$mounts" in *'/WebOSCompositor/settings.json '*) exit 1 ;; esac
+    mkdir -m 700 "$tmp"
+    printf '%s\n' '{"com.webos.surfacemanager":{"fullscreen":{"wiperTime":25}}}' > "$tmp/setting"
+    chmod 644 "$tmp/setting"
+    echo "$pid" > "$tmp/pid"
+    mount --bind "$tmp/setting" "$target"
+    owned "$target"
+    owned "$aliaspath"
+    ready
+    kill -HUP "$pid"
+    for _ in 1 2 3; do
+        sleep 3
+        ready
+        responds
+    done
+    ;;
+restore)
+    # ExecStopPost also runs when startup fails. Block retries on the next boot.
+    if [ "${SERVICE_RESULT:-success}" != success ]; then touch "$dir/disabled"; fi
+    [ -f "$tmp/pid" ] || exit 0
+    pid=$(cat "$tmp/pid")
+    if owned "$target"; then
+        umount "$target"
+        verify "$stock" "$target"
+        verify "$stock" "$aliaspath"
+        if ready && [ "$(systemctl is-system-running 2>/dev/null || :)" != stopping ]; then
+            kill -HUP "$pid"
+        fi
+    fi
+    rm -f "$tmp/setting" "$tmp/pid"
+    rmdir "$tmp"
+    ;;
+*) exit 2 ;;
+esac

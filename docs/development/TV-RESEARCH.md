@@ -6760,3 +6760,13 @@ December 2026:
   unchanged and `Stable Time Updated` changing within a second or so.
 - At 4K 30 Hz over the same cable they stayed at 0.
 - With no steady picture `Stable Time Updated` keeps the time of the last one.
+
+## Fullscreen focus on OLED55CX6LA (webOS 5.6.2)
+
+On firmware 04.64.00 the surface manager reads `fullscreen.wiperTime` under
+`com.webos.surfacemanager` from WebOSCompositor's settings.json on SIGHUP.
+Changing the 500 ms default to 25 ms brought median system focus on six warm
+Home returns from 569 to 109 ms. Browser focus moved from 159 to 166.5 ms.
+The two events are independent. Direct switches between Dashboard and User
+Guide also sped up at 100 ms, with no Home involved. See the
+[compatibility checks and rollback](details/tv-changes.md#cx-fullscreen-transition).

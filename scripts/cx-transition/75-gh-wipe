@@ -1,0 +1,9 @@
+#!/bin/sh
+# Optional CX transition. A failure must not block the other boot hooks.
+dir=/var/lib/webosbrew/gh-wipe
+[ -e "$dir/disabled" ] && exit 0
+[ -x "$dir/control" ] || exit 0
+mkdir -p /run/systemd/system || exit 0
+cp "$dir/gh-wipe.service" /run/systemd/system/gh-wipe.service || exit 0
+systemctl start --no-block gh-wipe.service
+exit 0

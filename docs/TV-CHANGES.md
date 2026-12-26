@@ -108,3 +108,9 @@ Glasshouse answers on your own network, on port 8080. It connects out only for t
     | **8082** | While **Share app icons** is on |
 
 [The full record](development/details/tv-changes.md) has every file, setting and service, and how each is undone.
+
+## Optional CX experiment
+
+The [25 ms fullscreen transition](development/details/tv-changes.md#cx-fullscreen-transition)
+is installed separately by hand. It affects every fullscreen app. Remove its
+boot hook separately when uninstalling Glasshouse.
